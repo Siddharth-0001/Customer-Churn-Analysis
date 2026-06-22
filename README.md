@@ -90,7 +90,7 @@ This solution covers:
 
 - **Data Source:** CSV file  
 - **MS SQL Server Management Studio:** Import & Transform using Wizard  
-- **SQL Server DB:** Store data & create analytical views  
+- **SQL Server DB:** Store data & create analytical views.  
 
 ---
 
