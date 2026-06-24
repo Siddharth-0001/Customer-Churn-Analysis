@@ -88,7 +88,7 @@ This solution covers:
 
 **ETL Framework:**
 
-- **Data Source:** CSV file  
+- **Data Source:** CSV file.  
 - **MS SQL Server Management Studio:** Import & Transform using Wizard.  
 - **SQL Server DB:** Store data & create analytical views.  
 
