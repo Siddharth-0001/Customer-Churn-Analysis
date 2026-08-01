@@ -4,7 +4,7 @@
 A complete **end-to-end data science project** to analyze customer churn using **SQL Server**, **Power BI**, and **Machine Learning**.  
 This solution covers:
 
-- **ETL** in **Microsoft SQL Server**
+- **ETL** in **MySQL Server**
 - **Dashboarding** in **Power BI**
 - **Exploratory Data Analysis (EDA)** using Python
 - **Predictive Modeling** using:
